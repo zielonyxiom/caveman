@@ -1,20 +1,8 @@
-```text
->>> import caveman
->>> help(caveman)
-Help on fork caveman:
-```
-
-# caveman
+<p align="center">
+  <img src=".github/assets/banner.svg" width="100%" alt="caveman terminal banner" />
+</p>
 
 **caveman** is a skill for AI coding agents (Claude Code, Codex, Gemini CLI, Cursor and others) that makes the agent answer in short, clipped sentences while keeping code, commands and error messages exact. This repository is a fork of [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee, copied on 3 July 2026, with no changes of its own <sup>[1]</sup>.
-
-| | |
-| --- | --- |
-| **Original author** | Julius Brussee |
-| **Upstream** | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) |
-| **Type** | Agent skill, plugin and slash commands |
-| **Requires** | Node.js 18+ for the installer |
-| **License** | MIT |
 
 ```text
 Contents
